@@ -19,5 +19,10 @@
     "label": "TEXT1",
     "category": "text",
     "link": "novel.html"
+  },
+  {
+    "image": "img/gallery/illust4.png",
+    "label": "イラスト4",
+    "category": "illust"
   }
 ]
