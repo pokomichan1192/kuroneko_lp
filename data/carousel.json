@@ -23,6 +23,12 @@
       "alt": "黒猫の遊び場（GAME）",
       "link": "https://kuroneko-kobo.com/game.html",
       "hasLink": true
+    },
+    {
+      "image": "img/hero/kuroneko_hero_onkure.png",
+      "alt": "黒猫千鶴コラボ中",
+      "link": "https://shop.dc7.co.jp/items/171088298",
+      "hasLink": true
     }
   ],
   "autoplay": true,
